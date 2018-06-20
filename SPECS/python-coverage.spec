@@ -8,7 +8,7 @@
 Name:           %{?scl_prefix}python-coverage
 Summary:        Code coverage testing module for Python
 Version:        3.6
-Release:        4%{?dist}
+Release:        5%{?dist}
 License:        BSD and (MIT or GPLv2)
 Group:          System Environment/Libraries
 BuildRoot:      %{_tmppath}/%{pkg_name}-%{version}-%{release}-root-%(%{__id_u} -n)
@@ -58,6 +58,9 @@ rm -rf %{buildroot}
 %{python_sitearch}/coverage*.egg-info/
 
 %changelog
+* Thu May 24 2018 Charalampos Stratakis <cstratak@redhat.com> - 3.6-5
+- Rebuild for multi-arch bootstrap
+
 * Mon Mar 13 2017 Tomas Orsava <torsava@redhat.com> - 3.6-4
 - Removed hashtag characters from the beginnings of lines in the license text
 
